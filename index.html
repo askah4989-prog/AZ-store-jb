@@ -1,0 +1,84 @@
+export default function AZStoreWebsite() { const products = [ { id: 1, title: 'Akun Sultan FF', detail: 'Bundle langka, Evo Gun, Skin Elite' }, { id: 2, title: 'Akun Full Skin', detail: 'Skin senjata lengkap + bundle keren' }, { id: 3, title: 'Akun Murah FF', detail: 'Cocok untuk pemula dan push rank' }, ];
+
+return ( <div className="min-h-screen bg-orange-50 text-gray-900"> <header className="bg-orange-600 text-white p-5 shadow-lg sticky top-0 z-50"> <div className="max-w-6xl mx-auto flex justify-between items-center"> <h1 className="text-3xl font-bold">AZ Store</h1> <nav className="flex gap-4 text-sm md:text-base"> <a href="#beranda">Beranda</a> <a href="#katalog">Katalog Akun</a> <a href="#testimoni">Testimoni</a> <a href="#admin">Hubungi Admin</a> </nav> </div> </header>
+
+<section id="beranda" className="relative bg-gradient-to-r from-orange-500 to-orange-700 text-white py-20 px-5">
+    <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 className="text-5xl font-bold mb-4">AZ Store Official</h2>
+        <p className="text-lg mb-6">Katalog akun Free Fire tema Anime & Free Fire. Banyak pilihan akun keren, bundle langka, dan skin premium.</p>
+        <a
+          href="https://wa.me/6281455107084"
+          className="bg-white text-orange-600 px-6 py-3 rounded-2xl font-bold shadow-lg inline-block"
+        >
+          Chat Admin untuk Harga
+        </a>
+      </div>
+      <div>
+        <img
+          src="https://images.unsplash.com/photo-1542751371-adc38448a05e"
+          alt="Banner Free Fire"
+          className="rounded-3xl shadow-2xl w-full h-[350px] object-cover"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section id="katalog" className="py-16 px-5 max-w-6xl mx-auto">
+    <h2 className="text-4xl font-bold text-center text-orange-600 mb-10">Katalog Akun Free Fire</h2>
+    <div className="grid md:grid-cols-3 gap-6">
+      {products.map((item) => (
+        <div key={item.id} className="bg-white rounded-3xl shadow-xl overflow-hidden border border-orange-200">
+          <img
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420"
+            alt={item.title}
+            className="w-full h-52 object-cover"
+          />
+          <div className="p-5">
+            <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+            <p className="text-gray-600 mb-4">{item.detail}</p>
+            <p className="font-semibold text-orange-600 mb-4">Chat Admin untuk Harga</p>
+            <a
+              href="https://wa.me/6281455107084"
+              className="block text-center bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-2xl font-bold"
+            >
+              Chat Admin
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section id="testimoni" className="bg-orange-100 py-16 px-5">
+    <div className="max-w-6xl mx-auto">
+      <h2 className="text-4xl font-bold text-center text-orange-600 mb-10">Testimoni Pelanggan</h2>
+      <div className="grid md:grid-cols-3 gap-6">
+        {[1,2,3].map((i) => (
+          <div key={i} className="bg-white rounded-3xl p-5 shadow-lg text-center">
+            <p className="font-bold mb-2">Bukti Transaksi #{i}</p>
+            <p className="text-gray-600">Pelanggan puas dengan pelayanan AZ Store.</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="admin" className="py-16 px-5 max-w-4xl mx-auto text-center">
+    <h2 className="text-4xl font-bold text-orange-600 mb-8">Hubungi Admin</h2>
+    <div className="flex flex-col md:flex-row gap-5 justify-center">
+      <a href="https://wa.me/6281455107084" className="bg-orange-500 text-white px-8 py-4 rounded-3xl text-lg font-bold shadow-lg">
+        Admin 1 - 081455107084
+      </a>
+      <a href="https://wa.me/6285142283588" className="bg-blue-500 text-white px-8 py-4 rounded-3xl text-lg font-bold shadow-lg">
+        Admin 2 - 085142283588
+      </a>
+    </div>
+  </section>
+
+  <footer className="bg-orange-600 text-white text-center py-5 font-bold">
+    AZ Store Official
+  </footer>
+</div>
+
+); }
